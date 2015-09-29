@@ -5,8 +5,7 @@ SSVM provides multiple types of content to the user in the form of place-able ob
 We are always seeking and adding in new features suggested and created by the community.
 
 * [Download and Installation](https://github.com/PerfectRaito/StarboundSimpleVoreMod/wiki/Download-and-Installation)
-* Content
-* Place-able Preds
-* NPC Tenants
+* Content - Place-able Preds
+* Content - NPC Tenants
 * How to Contribute
 * Warnings
