@@ -7,5 +7,5 @@ Place-able preds come in a wide variety and offer many different features. To us
 * Talkative Preds (Predators that will spout lines based on proximity, occupation, and interaction)
 * Healing Preds (About half of the preds will heal you like a bed when you are resting inside them)
 * Dangerous Preds (The other half digest. The damage is lethal. Indicated by the word "Hungry" in the name or a green dot on their icon)
-* Digestive Preds (Preds with special animations depending on your health within them.
+* Digestive Preds (Preds with special animations depending on your health within them.  
 Remember the preds are just fancy chairs so nearby NPCs and Tenants will use them occasionally.
