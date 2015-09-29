@@ -1,0 +1,12 @@
+## Welcome to the StarboundSimpleVoreMod wiki!
+
+The Starbound Simple Vore Mod is an ongoing project adding niche content to Starbound.
+SSVM provides multiple types of content to the user in the form of place-able objects and scripted NPC behavior.
+We are always seeking and adding in new features suggested and created by the community.
+
+* Download and Installation
+* Content
+* Place-able Preds
+* NPC Tenants
+* How to Contribute
+* Warnings
