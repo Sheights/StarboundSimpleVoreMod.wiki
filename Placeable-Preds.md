@@ -1,4 +1,4 @@
-## Place-able Preds
+## Placeable Preds
 
 The oldest feature to SSVM are the place-able predator objects.  They are essentially elaborate chairs to simulation the act of vore in various ways. To access these objects you will need the BellyBound Store. To access the BellyBound store, in game, press 'c' to open up the player crafting menu and craft it. The store takes up a lot of space but you may pick it back up after you select your purchase.  
   
