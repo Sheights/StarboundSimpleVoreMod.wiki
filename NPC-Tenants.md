@@ -6,6 +6,10 @@ SSVM offers a selection of NPC tenants who you may invite to your colony that wi
 
 To spawn one of our tenants you will have to firstly build them a room. The room must be enclosed with a backround and a certant set of furniture. To increase your chances for the pred you wish to spawn try to match the requirements for the pred by using furniture with the same tag.
 
+For a complete list of the different tendants you can spawn, check [this link](http://issheights-true.tumblr.com/preds).
+
+One should note that the amount of items required (besides the door and light) is the amount of "blocks" that contains that tag. A block is not simply any kind of block like dirt or stone, but the size of the furnitures. To explain, when a tag spesifies you need "24 sea blocks", it simply means that the room must have furniture with the tag "sea" that covers an area of 24 blocks. One block being the size of planks, dirt or such while holding shift.
+
 Items in Starbound have a 'tag'. This tag basicly spesify what class they belong to. You can find a list of items spesific to a tag from [this link](https://starbounditems.herokuapp.com/tags).
 
 In addition to adding in the furniture, you also need a badge. To quickly summerise, the badges are as following:
