@@ -7,7 +7,7 @@ We are always seeking and adding in new features suggested and created by the co
 *This wiki was last updated at 18th of January, 2016*
 
 * [Download and Installation](https://github.com/PerfectRaito/StarboundSimpleVoreMod/wiki/Download-and-Installation)
-* [Content - Placeable Preds](https://github.com/PerfectRaito/StarboundSimpleVoreMod/wiki/Place-able-Preds)
+* [Content - Placeable Preds](https://github.com/PerfectRaito/StarboundSimpleVoreMod/wiki/Placeable-Preds)
 * [Content - NPC Tenants](https://github.com/PerfectRaito/StarboundSimpleVoreMod/wiki/NPC-Tenants)
 * [Content - The RP Tool](https://github.com/PerfectRaito/StarboundSimpleVoreMod/wiki/The-RP-Tool-V1)
 * [How to Contribute](https://github.com/PerfectRaito/StarboundSimpleVoreMod/wiki/Contribution)
