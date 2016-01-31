@@ -21,7 +21,7 @@ In addition to adding in the furniture, you also need a badge. To quickly summer
 	For fatal cock vore, place down a C badge and a D badge.
 	The P badge is for the prey system mentioned down below.
 
-To finish your hoem, you need to place down a 'Colony Deed' or a 'Compact Deed', both which you can buy from our Bellybound stores or Frogg Furnishing. If everything has been done correctly your pred (or prey) will spawn.
+To finish your home, you need to place down a 'Colony Deed' or a 'Compact Deed', both which you can buy from our Bellybound stores or Frogg Furnishing. If everything has been done correctly your pred (or prey) will spawn.
 
 ### NPC Features
 
